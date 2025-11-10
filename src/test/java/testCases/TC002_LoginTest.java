@@ -46,6 +46,10 @@ public class TC002_LoginTest extends BaseClass {
 		System.out.println("Line 1 - my name is somesh sunar");
 		System.out.println("Line 2 - my mother's name is Laxmi Devi");
 		System.out.println("Line 3 - my father's name is Nand Bahadur");
+		
+		System.out.println("My Girlfriend name is Aakriti Chhetri");
+		System.out.println("I am getting married to Aakriti Chhetri");
+		System.out.println("Aakriti Loves me a lot");
 	}
 
 }

@@ -74,4 +74,15 @@ public class TC001_AcccountRegistrationTest extends BaseClass{
 		
 		
 	}
+	
+	
+	@Test
+	public void demoMethod2() {
+		int a=5;
+		int b=10;
+		int c=20;
+		int val = a*a + b*b + c*c;
+		
+		System.out.println("Value : " + val);
+	}
 }
