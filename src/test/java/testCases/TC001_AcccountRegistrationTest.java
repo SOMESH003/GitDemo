@@ -85,4 +85,24 @@ public class TC001_AcccountRegistrationTest extends BaseClass{
 		
 		System.out.println("Value : " + val);
 	}
+	
+	@Test
+	public void demoMarriage() {
+		String husband = "Somesh Sunar";
+		String wife = "Aakriti Chhetri";
+		
+		System.out.println(husband + " Weds " + wife);
+	}
+	
+	@Test
+	public void demoCAlc() {
+		int p=500000;
+		int r=8;
+		int t=20;
+		
+		double si = (p*r*t)/100;
+		System.out.println(si);
+	}
+	
+	
 }
