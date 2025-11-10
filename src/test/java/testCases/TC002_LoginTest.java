@@ -31,12 +31,21 @@ public class TC002_LoginTest extends BaseClass {
 			MyAccountPage macc = new MyAccountPage(driver);
 			boolean targetPage = macc.isMyAccountPageExists();
 			
+			
+			
 			Assert.assertTrue(targetPage);
 		}catch (Exception e) {
 			Assert.fail();
 		}
 		logger.info("***** Finished TC002_LoginTest *****");
 		
+	}
+	
+	@Test
+	public void dummyMethod() {	
+		System.out.println("Line 1 - my name is somesh sunar");
+		System.out.println("Line 2 - my mother's name is Laxmi Devi");
+		System.out.println("Line 3 - my father's name is Nand Bahadur");
 	}
 
 }
